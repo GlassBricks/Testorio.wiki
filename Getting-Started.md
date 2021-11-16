@@ -22,10 +22,10 @@ end
 
 Happy testing!
 
-## Also see
+**See the following for more details:**
 
-- [Defining tests](Defining tests)
-- [Test configuration and running tests](Test configuration and running tests)
-- [Type definitions and Tools](Tye definitions and Tools)
-- [In-world tests](In-world tests)
-- [Test scenarios](Test scenarios)
+- [[Defining tests]]
+- [[Test configuration and running tests]]
+- [[Type definitions and Tools]]
+- [[In-world tests]]
+- [[Test scenarios]]

@@ -83,7 +83,7 @@ describe("a block", function()
    -- everything in here will be skipped unless it also has .only
 end)
 ```
-You probably want to remove `.only` at some later point.
+You probably would want to remove `.only` at some later point.
 
 ### Todo
 

@@ -24,8 +24,8 @@ Happy testing!
 
 ## Also see
 
-- [Defining tests]()
-- [Test configuration and running tests]()
-- [In-world tests]()
-- [Test scenarios]()
-- [Test outputs and integration]()
+- [Defining tests](Defining tests)
+- [Test configuration and running tests](Test configuration and running tests)
+- [Type definitions and Tools](Tye definitions and Tools)
+- [In-world tests](In-world tests)
+- [Test scenarios](Test scenarios)

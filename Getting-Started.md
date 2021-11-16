@@ -1,4 +1,4 @@
-## To get started:
+## Quickstart
 
 1. Add one or more test file to your mod, like below:
 ```lua
@@ -22,7 +22,7 @@ end
 
 Happy testing!
 
-## Also see:
+## Also see
 
 - [Defining tests]()
 - [Test configuration and running tests]()

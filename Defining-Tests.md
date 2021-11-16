@@ -136,7 +136,7 @@ test("Items appear if I wish for it", function()
 end)
 ```
 
-You can optionally pass a timeout as a number of ticks to `async`. **The default timeout is 60*60 ticks, or 1 minute in-game.** This can be changed in the [test configuration](Test running and configuration).
+You can optionally pass a timeout as a number of ticks to `async`. **The default timeout is 60*60 ticks, or 1 minute in-game.** This can be changed in the [[test configuration|Test configuration and running tests]].
 
 ## Ticks between tests
 By default, there is no ticks between running different tests. If you would like specify a time to wait in between tests, you can specify `ticks_between_tests(ticks)`. This will effect the current describe block/file only:

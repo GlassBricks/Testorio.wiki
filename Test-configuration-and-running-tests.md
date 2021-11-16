@@ -1,0 +1,43 @@
+## Registering tests
+
+To register your mod with testorio, add this to the end of your control.lua:
+```lua
+if script.active_mods.testorio then
+    require("__testorio__.init")(
+      {list of test files (require paths)},
+      {test config (optional, see below)}
+    )
+end
+```
+You do _not_ have to add `testorio` as a dependency for your mod.
+
+You should not import test files in "regular" code, as testorio may not be active.
+
+The test files & setup will only be loaded if both the `testorio` mod is active _and_ your mod is selected for testing.
+
+## Running your tests
+
+1. Make sure both `Testorio` and your mod/scenario is enabled
+2. Open any world/your scenario)
+3. Click the "tests" button on the upper left corner
+4. Select your mod from the list. If you do not see your mod listed, make sure added the above snippet to your control.lua.
+5. Click "run tests"
+
+## Test output
+
+By default, a in-game progress gui will show up which includes the test output. If you disable the gui, it will be test output will be printed to the chat instead.
+The test output will also be printed to the factorio log file. If [factorio DebugAdapter](https://github.com/justarandomgeek/vscode-factoriomod-debug) is detected, the output will instead be printed to the debug console with clickable links.
+
+## Test config
+You can optionally specify options in a table as a second parameter to `require("__testorio__/init")`:
+| field         | Default value | Description |
+|--------------|-----------|------------|
+| show_progress_gui | true    | Show the in-game progress gui. If disabled, test output will be put in chat instead.       |
+| default_timeout      | 3600 | Default timeout for "asynchronous" tests   |
+| default_ticks_between_tests | 0 | Default ticks to wait between tests |
+| game_speed | 1000 | game speed to set when tests are run. This is only set once at the beginning of a test run |
+| log_level | `"debug"` if debugadapter is enabled, else `"basic"` | One of `"basic"`, `"debug"`, or `"trace"`, in increasing verbosity. Controls the level of detail in test output |
+| test_pattern | none | If specified, only tests with a path matching the given string pattern are run. Test paths are in the form `(file) > (describe block name) > (more if nested) > (test name)`. |
+| before_test_run | none | A function to call immediately before tests are run. Note that this is also called again if a test that uses `after_mod_reload` or `after_script_reload` is run. |
+| after_test_run | none | A function to call immediately after a test run completes, no matter the result. |
+

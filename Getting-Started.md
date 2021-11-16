@@ -1,6 +1,6 @@
 ## Quickstart
 
-1. Add one or more test file to your mod, like below:
+1. Add one or more test files to your mod, like below:
 ```lua
 -- my-first-test.lua
 test("Hello, World!", function()

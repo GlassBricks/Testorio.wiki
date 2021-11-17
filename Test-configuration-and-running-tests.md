@@ -24,10 +24,12 @@ The test files & setup will only be loaded if both the `testorio` mod is active 
 5. Click "run tests"
 
 ## Test output
+The default behavior for test output is:
 
-By default, a in-game progress gui will show up which includes the test output. If you disable the gui, it will be test output will be printed to the chat instead.
+A in-game progress gui will show up which includes the test output; if the gui is disabled, the test output will be printed to the chat.
 The test output will also be printed to the factorio log file. If [factorio DebugAdapter](https://github.com/justarandomgeek/vscode-factoriomod-debug) is detected, the output will instead be printed to the debug console with clickable links.
 
+Output behavior can be adjusted in the config (see below):
 ## Test config
 You can optionally specify options in a table as a second parameter to `require("__testorio__/init")`:
 | field         | Default value | Description |
@@ -37,6 +39,9 @@ You can optionally specify options in a table as a second parameter to `require(
 | default_ticks_between_tests | 0 | Default ticks to wait between tests |
 | game_speed | 1000 | game speed to set when tests are run. This is only set once at the beginning of a test run |
 | log_level | `"debug"` if debugadapter is enabled, else `"basic"` | One of `"basic"`, `"debug"`, or `"trace"`, in increasing verbosity. Controls the level of detail in test output |
+| log_to_game | !show_progress_gui | if test output should be logged to in-game chat |
+| log_to_DA | true | if test output should be logged to debugadapter debug console |
+| log_to_log | !log_to_DA | if test output should be logged to factorio log file |
 | test_pattern | none | If specified, only tests with a path matching the given string pattern are run. Test paths are in the form `(file) > (describe block name) > (more if nested) > (test name)`. |
 | before_test_run | none | A function to call immediately before tests are run. Note that this is also called again if a test that uses `after_mod_reload` or `after_script_reload` is run. |
 | after_test_run | none | A function to call immediately after a test run completes, no matter the result. |

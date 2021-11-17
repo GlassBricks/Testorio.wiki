@@ -18,7 +18,7 @@ end
 4. Open/create any save:
 - Click the "Tests" button in the top left corner
 - Select your mod
-- Click "Run Tests"
+- Click "Reload & Run"
 
 Happy testing!
 

@@ -27,6 +27,6 @@ If using [TypescriptToLua](https://typescripttolua.github.io/) together with [ty
 
 The `testorio` npm package also comes with factorio-mod-linker, a cli tool (`fml`), which creates symlinks of mod development folders in your factorio mods folder.
 
-You need to have a `.factoriorc(.yml, .json)` file which contains the field `mods_path`, specifying the path to the target factorio mods folder.
+You need to have a `.factoriorc(.yml, .json)` file which contains the field `factorio_mods_path`, specifying the path to the target factorio mods folder.
 
 After installing, run `fml --help` for more details.

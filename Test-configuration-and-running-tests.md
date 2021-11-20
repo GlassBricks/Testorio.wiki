@@ -21,7 +21,7 @@ The test files & setup will only be loaded if both the `testorio` mod is active 
 2. Open any world/a particular test scenario
 3. Click the "tests" button on the upper left corner
 4. Select your mod from the list. If you do not see your mod listed, make sure you have added the above snippet to your control.lua, and click "Reload".
-5. Click "run tests"
+5. Click "Reload & Run", or "Run Now" to skip reload.
 
 ## Test output
 The default behavior for test output is:

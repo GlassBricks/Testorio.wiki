@@ -161,7 +161,7 @@ end).after_mod_reload(function()
     assert.not_nil(getmetatable(global.something))
 end)
 ```
-`after_mod_reload(fn)` or `after_script_reload(fn)` call `game.reload_mods()` and `game.reload_script()`, respectively.
+`after_mod_reload(fn)` and `after_script_reload(fn)` call `game.reload_mods()` and `game.reload_script()`, respectively.
 
 **WARNING**: A save/reload will _completely rerun all files_, meaning all effects of the test/hook, and anything not in the `global` table or otherwise surviving a save and reload will be reset:
 ```lua

@@ -1,6 +1,6 @@
 ## Registering tests
 
-To register your mod with testorio, add this to the end of your control.lua:
+To register your mod with Testorio, add this to the end of your control.lua:
 ```lua
 if script.active_mods.testorio then
     require("__testorio__.init")(

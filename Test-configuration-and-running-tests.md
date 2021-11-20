@@ -24,12 +24,12 @@ The test files & setup will only be loaded if both the `testorio` mod is active 
 5. Click "Reload & Run", or "Run Now" to skip reload.
 
 ## Test output
-The default behavior for test output is:
+By default, the test output behaves as follows:
 
-A in-game progress gui will show up which includes the test output; if the gui is disabled, the test output will be printed to the chat.
+A in-game progress gui will appear which includes the test output. If the gui is disabled, the test output will be printed to the chat instead.
 The test output will also be printed to the factorio log file. If [factorio DebugAdapter](https://github.com/justarandomgeek/vscode-factoriomod-debug) is detected, the output will instead be printed to the debug console with clickable links.
 
-Output behavior can be adjusted in the config (see below):
+This behavior can be adjusted in the config (see below):
 ## Test config
 You can optionally specify options in a table as a second parameter to `require("__testorio__/init")`:
 | field         | Default value | Description |

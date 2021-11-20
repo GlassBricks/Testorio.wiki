@@ -28,4 +28,4 @@ Happy testing!
 - [[Defining tests]]
 - [[Test configuration and running tests]]
 - [[In-world tests]]
-- [[Test scenarios/automatic test runs]]
+- [[Test scenarios and automatic test runs]]

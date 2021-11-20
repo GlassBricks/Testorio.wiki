@@ -118,7 +118,7 @@ end)
 
 To create an async tests, call `async()` in the test, and `done()` when the test is done.
 
-To assist in creating async tests, you can use `on_tick(fn)` which adds a function that will run every tick during this test (excluding the current one), and `after_ticks(ticks, fn)` to add function that will be called at a later time:
+To assist in creating async tests, you can use `on_tick(fn)` to add a function that will run every tick during this test, and `after_ticks(ticks, fn)` to add a function that will be called at a later time:
 
 Example:
 ```lua

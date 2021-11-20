@@ -163,7 +163,7 @@ end)
 ```
 `after_mod_reload(fn)` and `after_script_reload(fn)` call `game.reload_mods()` and `game.reload_script()`, respectively.
 
-**WARNING**: A save/reload will _completely rerun all files_, meaning all effects of the test/hook, and anything not in the `global` table or otherwise surviving a save and reload will be reset:
+**WARNING**: A save/reload will _completely rerun all files_, meaning all effects of the test, hooks, and anything else not stored in `global` or otherwise not surviving a reload will be reset:
 ```lua
 local foo = 0
 test("reload test", function()
@@ -173,6 +173,6 @@ end).after_mod_reload(function()
     assert.equal(0, foo)
 end)
 ```
-This is also why it is required to specify a separate function, so it is harder to run into issues relating to this.
+This is also why it is required to specify a separate scope, so it is less easy to mistakenly run into issues.
 
 This works internally by saving some data to the global table on where to resume test running.

@@ -3,12 +3,15 @@
 Type definitions are available for Testorio for IDE support:
 
 If using `lua` and type documentation comments (e.g. sumenko lua, emmyLua, luanalysis):
- - Copy the `testorio.def.lua` at the root of this repository somewhere, and include it in your project.
- - These type definitions currently does not also include module declarations.
+
+- Copy the `testorio.def.lua` at the root of this repository somewhere, and include it in your project.
+- These type definitions currently do not also include module declarations.
 
 If using [TypescriptToLua](https://typescripttolua.github.io/) together with [typed-factorio](https://github.com/GlassBricks/typed-factorio):
- - Install the `testorio` npm package
- - Add the following to your `tsconfig.json`:
+
+- Install the `testorio` npm package
+- Add the following to your `tsconfig.json`:
+
 ```diff
 {
     "compilerOptions": {

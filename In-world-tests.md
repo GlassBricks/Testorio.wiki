@@ -6,11 +6,13 @@ Testorio adds an "enabler tool" in-game which allows you to enable or disable (s
 Normal select to enable, and alt-select to disable all entities in the selected area.
 
 ## Area utils
+
 The `__testorio__.testUtil.areas` module provides some utilities for testing in-world setups.
 
 If using TypescriptToLua with type definitions (see [[Type definitions and tools]]), declarations for these modules are also included.
 
 ### enable_all, disable_all
+
 `function enable_all(surface: SurfaceIdentification, area: BoundingBox | string | number): (LuaSurface, BoundingBox)`
 
 `function disable_all(surface: SurfaceIdentification, area: BoundingBox | string | number): (LuaSurface, BoundingBox)`

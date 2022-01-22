@@ -28,9 +28,9 @@ If your import files in your tests that are not loaded otherwise, make sure this
 
 By default, an in-game gui will appear which displays the test output. If the gui is disabled, by default the test output will be printed to the chat instead. The test output will also be printed to the factorio log file. If [factorio DebugAdapter](https://github.com/justarandomgeek/vscode-factoriomod-debug) is detected, the output will instead be printed to the debug console with clickable links.
 
-This behavior can be adjusted in the [[test config|Test run config]].
+This behavior can be adjusted in the [[test run config|Test run config]].
 
 ## See also
 
-- [[Test-run-config]]
-- [[Test-scenarios]]
+- [[Test run config]]
+- [[Test scenarios]]

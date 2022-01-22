@@ -168,13 +168,13 @@ test("a another test", function()
 end)
 ```
 
-You can specify a different default ticks_between_tests via the test config: see [[test run config|Test run config]].
+You can specify a different default ticks_between_tests in the [[test run config|Test run config]].
 
 ## Testing save/reload behavior
 
 You can test save/reload behavior by adding `after_mod_reload(fn)` or `after_script_reload(fn)` after the definition of a test. These call `game.reload_mods()` and `game.reload_script()`, respectively.
 
-This will also add the [tag](Tags) `"after_mod_reload"` or `"after_script_reload"` to the test.
+This will also add the [tag](#Tags) `"after_mod_reload"` or `"after_script_reload"` to the test.
 
 **WARNING**: A save/reload will **rerun** all files, meaning all effects of the test and hooks, and anything else not properly stored in `global` will be reset.
 

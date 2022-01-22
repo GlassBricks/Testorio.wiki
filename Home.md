@@ -1,5 +1,5 @@
 Welcome to the Testorio wiki!
 
-For a quick start, see [[Getting started]].
+See [[Getting started]] for a quickstart.
 
-More detailed info can be found on the sidebar -->
+More pages can be found in the sidebar ->

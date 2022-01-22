@@ -10,7 +10,7 @@ Use normal selection to enable entities, and alt-select to disable entities.
 
 The `__testorio__.testUtil.areas` module provides some utilities for testing in-world setups.
 
-If using TypescriptToLua with [[type definitions|Type definitions and tools]], type definitions for these modules are included.
+If using TypescriptToLua with [[type definitions|Development tools]], type definitions for these modules are included.
 
 ### enable_all, disable_all
 

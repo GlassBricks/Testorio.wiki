@@ -1,6 +1,7 @@
 ## Quickstart
 
 1. Add one or more test files to your mod, like below:
+
 ```lua
 -- my-first-test.lua
 test("Hello, World!", function()
@@ -9,7 +10,7 @@ test("Hello, World!", function()
 end)
 ```
 
-2. Add this to the bottom of your control.lua:
+2. Add the following to the bottom of your `control.lua`:
 
 ```lua
 if script.active_mods.testorio then
@@ -17,19 +18,11 @@ if script.active_mods.testorio then
 end
 ```
 
-3. Open factorio and download testorio from the mod portal
-4. Open/create any save:
-
-- Click the "Tests" button in the top left corner
-- Select your mod
-- Click "Reload & Run"
+3. Open factorio and download the mod `Testorio`
+4. Open or create any world
+5. Click the "Tests" button in the top left corner, and select your mod
+6. Click "Run Now"
 
 Happy testing!
 
-**Also see the following for more details:**
-
-- [[Type definitions and Tools]]
-- [[Defining tests]]
-- [[Test configuration and running tests]]
-- [[In-world tests]]
-- [[Test scenarios and automatic test runs]]
+**See the sidebar for pages with more details.**

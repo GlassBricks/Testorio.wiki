@@ -22,13 +22,17 @@ If your import files in your tests that are not loaded otherwise, make sure this
 1. Make sure both `testorio` and your mod/scenario is enabled
 2. Open a world/scenario
 3. Click the "tests" button in the upper left corner, and select your mod from the list. If you do not see your mod listed, make sure you have added the above snippet to your `control.lua`.
-5. Click "Reload & Run" or "Run Now".
+4. Click "Reload & Run" or "Run Now".
 
 ## Test output
 
 By default, an in-game gui will appear which displays the test output. If the gui is disabled, by default the test output will be printed to the chat instead. The test output will also be printed to the factorio log file. If [factorio DebugAdapter](https://github.com/justarandomgeek/vscode-factoriomod-debug) is detected, the output will instead be printed to the debug console with clickable links.
 
 This behavior can be adjusted in the [[test run config|Test run config]].
+
+## Rerunning tests
+
+You can rerun tests by clicking the "Reload & Run" button. This will add the tag "no_rerun" to the tag blacklist, so you can exclude tests that cannot be rerun (typically those that interact with the world in a non-resettable way).
 
 ## See also
 

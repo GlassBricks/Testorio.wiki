@@ -35,6 +35,8 @@ You can use `before_each` and `after_each` to add code that will be run before/a
 
 These hooks will be scoped to the `describe` block or file they are called in.
 
+Additionally, there is the `after_test` hook, which should be called _within_ a test. This is meant for declaring cleanup code that will be used within the current test only, regardless of whether it passes or fails.
+
 `after_xxx` hooks will always run regardless of if a test passed or failed.
 
 ```lua
@@ -55,7 +57,11 @@ after_each(function()
 end)
 
 test("some test", function()
-    -- some test that interacts with the world
+    after_test(function()
+        clean_up_for_this_test_only()
+    end)
+
+    assert(...)
 end)
 ```
 
@@ -198,4 +204,3 @@ end)
 ```
 
 This works internally by saving some data to the global table on where to resume running tests.
-

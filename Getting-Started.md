@@ -21,7 +21,7 @@ end
 3. Open factorio and download the mod `Testorio`
 4. Open or create any world
 5. Click the "Tests" button in the top left corner, and select your mod
-6. Click "Run Now"
+6. Click "Run"
 
 Happy testing!
 

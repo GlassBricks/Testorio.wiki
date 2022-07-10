@@ -19,10 +19,10 @@ If your import files in your tests that are not loaded otherwise, make sure this
 
 ## Running tests
 
-1. Make sure both `testorio` and your mod/scenario is enabled
-2. Open a world/scenario
+1. Make sure both `testorio` and your mod is enabled
+2. Open/create a world/scenario
 3. Click the "tests" button in the upper left corner, and select your mod from the list. If you do not see your mod listed, make sure you have added the above snippet to your `control.lua`.
-4. Click "Reload & Run" or "Run Now".
+4. Click "Run"
 
 ## Test output
 
@@ -32,7 +32,7 @@ This behavior can be adjusted in the [[test run config|Test run config]].
 
 ## Rerunning tests
 
-You can rerun tests by clicking the "Reload & Run" button. This will add the tag "no_rerun" to the tag blacklist, so you can exclude tests that cannot be rerun (typically those that interact with the world in a non-resettable way).
+You can rerun tests by clicking the "Reload & Run" button in the config gui, after tests have finished. This will add "no_rerun" to the tag blacklist, so you can exclude tests that cannot be rerun (e.g. if it interacts with the world in a non-resettable way).
 
 ## See also
 

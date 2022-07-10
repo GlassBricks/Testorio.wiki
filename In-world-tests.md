@@ -1,11 +1,5 @@
 It can be difficult to create some in-world setups programmatically. For these scenarios, Testorio provides utilities to create tests that run in a particular world/scenario and interact with pre-made setups.
 
-## Enabler tool
-
-Testorio adds an "enabler" selection tool in-game which allows you to enable or disable (set active or inactive) all entities in an area. You can obtain this in the shortcuts window (usually bottom left corner).
-
-Use normal selection to enable entities, and alt-select to disable entities.
-
 ## Area utils
 
 The `__testorio__.testUtil.areas` module provides some utilities for testing in-world setups.
@@ -26,7 +20,7 @@ Returns the resulting lua surface and bounding box, as two return values.
 
 `function test_area(surface: SurfaceIdentification, area: BoundingBox | string | number): (LuaSurface, BoundingBox)`
 
-Behaves similarly to `enable_all`, but also checks that all entities were previously disabled. This ensures that no entities were active before the test is run, possibly causing inconsistent behavior if other tests take multiple ticks were run before.
+Behaves similarly to `enable_all`, but also checks that all entities were previously disabled. This ensures that no entities were active before the test is run, possibly causing inconsistent behavior if other tests that take multiple ticks were run before.
 
 Example, with the shown apparatus:
 

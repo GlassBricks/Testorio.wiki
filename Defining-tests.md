@@ -99,10 +99,10 @@ test.todo("find more iron")
 
 ## Each tests
 
-To run a test on multiple data, you can use `test.each` or `describe.each`. The first parameter is a list of arguments. The name of the test/describe block will be formatted with `string.format` with each test argument, and the arguments will be passed to your test function:
+To run a test on multiple data, you can use `test.each` or `describe.each` with a list of arguments, as shown below. The name of the test/describe block will be formatted with `string.format` with each test argument, and the arguments will be passed to your test function:
 
 ```lua
-test.each({2, 6, 8}, "%d is even", function(v)
+test.each({2, 6, 8})("%d is even", function(v)
     assert.are_equal(0, v % 2)
 end)
 ```
@@ -114,7 +114,7 @@ test.each({
  {1, 1, 2},
  {3, 4, 7},
  {2, 2, 5}
-}, "%d + %d = %d", function(a, b, c)
+})("%d + %d = %d", function(a, b, c)
     assert.are_equal(c, a + b)
 end)
 ```
@@ -153,7 +153,7 @@ tag("tag1", "tag2")
 test("a tagged test", function() ... end)
 ```
 
-Adding a tag to a block will affect all the tags inside it.
+Adding a tag to a block will affect all the tests/blocks inside it.
 
 Tests can be whitelisted/blacklisted by tag via the [[test run config|Test run config]].
 

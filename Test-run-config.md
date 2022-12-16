@@ -14,6 +14,7 @@ You can optionally pass a config table as a second parameter to `require("__test
 | test_pattern                | none               | If specified, only tests with a path matching the given string pattern are run. Test paths are in the form `(file) > (describe block name) > (more if nested) > (test name)`. |
 | tag_whitelist               | none               | A table (list) of string tags. If specified, only tests with all these tags will be run                                                                                       |
 | tag_blacklist               | none               | A table (list) of string tags. If specified, tests with any of these tags will be skipped                                                                                     |
+| load_luassert               | true               | If luassert will be loaded as globals in tests.                                                                                                                               |
 | before_test_run             | none               | A function to call immediately before tests are run                                                                                                                           |
 | after_test_run              | none               | A function to call immediately after a test run completes                                                                                                                     |
 
